@@ -12,6 +12,8 @@ Welcome to the HealthHeroes wiki!
 | **Label** | **User Story** |
 | ------------- | ------------- |
 | Check Points | As a *Player* I want to check the points I have earned so that I can use them to level up. |
-| Random level up | |
-| Earn Points | |
-| Check Friends leaderboard | |
+| Random level up | As a *Player* I want to be able to randomly level up so that I can grow my character. |
+| Earn Points | As a *Player* I want to earn points so that I am able to use them on my character. |
+| Check Friends leaderboard | As a *Player* I want to check my Friends leaderboard so that I can compete with friends. |
+| Check my current character | As a *Player* I want to check my current character so I can see my progress. |
+| Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on playing Health Heroes so that I can focus on working out and not have to think about the app. |
