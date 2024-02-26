@@ -16,4 +16,4 @@ Welcome to the HealthHeroes wiki!
 | Earn Points | As a *Player* I want to earn points so that I am able to use them on my character. |
 | Check Friends leaderboard | As a *Player* I want to check my Friends leaderboard so that I can compete with friends. |
 | Check my current character | As a *Player* I want to check my current character so I can see my progress. |
-| Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on playing Health Heroes so that I can focus on working out and not have to think about the app. |
+| Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on working out and not have to think about the app. |
