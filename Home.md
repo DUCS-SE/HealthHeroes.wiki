@@ -19,5 +19,11 @@ Welcome to the HealthHeroes wiki!
 | Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on working out and not have to think about the app. |
 | Track my run | As a *Player* I want to be able to see how far I have gone on a run so that I can see how much time I have worked out, the map of my run, and how many calories I have burnt. |
 | Track my bike | As a *Player* I want to be able to see how far I have gone on a bike so that I can see how much time I have worked out, the map of my bike, and how many calories I have burnt. |
+| Read About Possible Character Modifications | As a *Player* I want to be able to read about possible character modifications so that I can know what I am gaining points to achieve and know how many points the modifications would cost. |
+| Watch Game Tutorial | As a *Player* I want to be able to watch a tutorial of the app so that I know all of the features and what I can do with the app. |
+| Read Interface | As a *Player* I want to be able to read the app interface so that I can properly use the features. |
+| Accurate GPS Position | As a *Player* I would like my position to be read by the app correctly within 0.1 miles so that I can track my distance traveled and be certain that the data is fairly accurate. |
+| Create profile page |
+| View character attributes in detail | As a *Player* I want to be able to
 
 ## Use Case Diagram
