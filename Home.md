@@ -19,3 +19,5 @@ Welcome to the HealthHeroes wiki!
 | Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on working out and not have to think about the app. |
 | Track my run | As a *Player* I want to be able to see how far I have gone on a run so that I can see how much time I have worked out, the map of my run, and how many calories I have burnt. |
 | Track my bike | As a *Player* I want to be able to see how far I have gone on a bike so that I can see how much time I have worked out, the map of my bike, and how many calories I have burnt. |
+
+## Use Case Diagram
