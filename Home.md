@@ -27,8 +27,9 @@ Welcome to the HealthHeroes wiki!
 | Accurate GPS Position | As a *Player* I would like my position to be read by the app correctly within 0.1 miles so that I can track my distance traveled and be certain that the data is fairly accurate. |
 | View character attributes in detail | As a *Player* I want to be able to view my character attributes so that I know what I have changed about my character from the generic selection character. |
 
+## Revised:
 
-| **Label** | **Revised User Story** |
+| **Label** | **User Story** |
 | ------------- | ------------- |
 | Check Points | As a *Player* I want to check the points I have earned so that I can use them to level up. |
 | Random level up | As a *Player* I want to be able to randomly level up so that I can grow my character. |
