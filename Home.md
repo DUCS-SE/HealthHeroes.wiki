@@ -134,3 +134,7 @@ Welcome to the HealthHeroes wiki!
 |Tech-R-5|Incompatible with older devices.|Test the app on many devices, and add support for as many mobile devices as possible.|
 |Tech-R-6|No experience developing multiplayer systems.|Work through online tutorials to learn.|
 |Tech-R-7|Gamification has low effectiveness.|Collect player data and conduct surveys to regularly adjust gamification elements.|
+
+## Abuse Cases
+
+|Security Risk|How|
