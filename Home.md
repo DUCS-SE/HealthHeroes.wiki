@@ -139,3 +139,6 @@ Welcome to the HealthHeroes wiki!
 
 |**Security Risk**|**How**|
 | ------------- | ------------- |
+|Insecure Design| We would likely have insecure design as we do not know what level of security design is required. As new programmers and product makers we do not have much experience in this field.|
+|Software and Data Integrity Failures| Our data integrity would likely not be high as our application deals directly with the health app provided by the phone.|
+
