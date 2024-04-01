@@ -137,4 +137,5 @@ Welcome to the HealthHeroes wiki!
 
 ## Abuse Cases
 
-|Security Risk|How|
+|**Security Risk**|**How**|
+| ------------- | ------------- |
