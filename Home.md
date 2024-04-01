@@ -39,6 +39,7 @@ Welcome to the HealthHeroes wiki!
 |||
 
 ## Risk Analysis
+The Risk analysis that follows is based upon the analysis on the following page, [Risk Analysis Worksheet](https://github.com/DUCS-SE/HealthHeroes/wiki/Risk-Analysis-Worksheet)
 
 **HealthHeroes Technical Risk Severity**
 |||**Business Goals**|**Business Goals**|**Business Goals**|
