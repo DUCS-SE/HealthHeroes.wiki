@@ -120,6 +120,11 @@ Welcome to the HealthHeroes wiki!
 |Tech-R-6|No experience developing multiplayer systems.|Work through online tutorials to learn.|
 |Tech-R-7|Gamification has low effectiveness.|Collect player data and conduct surveys to regularly adjust gamification elements.|
 
+## Effort Estimate
+### Nominal Effort Calculation
+|**Screen/Report**|**Complexity**|**Obj Points**|**Notes**|
+| ------------- | ------------- |------------- | ------------- |
+
 ## Abuse Cases
 
 |**Security Risk**|**How**|
