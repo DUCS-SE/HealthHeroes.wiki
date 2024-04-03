@@ -36,7 +36,32 @@ Welcome to the HealthHeroes wiki!
 ## Technology Plan
 |**Technology**|**Experience Rating**|
 | ------------- | ------------- |
-|||
+|**Phone App Technologies**||
+|iOS|Tutorial|
+|Android|Tutorial|
+|React Native|Tutorial|
+|Flutter|None|
+|**Health App Integration**||
+|Samsung Privileged Health|None|
+|HealthKit(Apple)|None|
+|**Application & Web Development**||
+|Javascript|Moderate|
+|Typescript|Small Scale|
+|Java|None|
+|JQuery Mobile|None|
+|Bootstrap Framework|None|
+|**Web Server Scripting**||
+|Node.js|Moderate|
+|PHP|Tutorial|
+
+### Experience Rating Scale
+|**Rating Value**|**Description**|
+|----------------|---------------|
+|None|No experience using the technology|
+|Tutorial|Have worked through tutorials on the technology or have used the technology in a class|
+|Small Scale|Have completed a project for a class using the technology or completed a small program on your own to learn the technology|
+|Moderate|Have used the technology in more that one class or have used in some job|
+|Extensive|Have used the technology extensively on a job|
 
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page, [Risk Analysis Worksheet](https://github.com/DUCS-SE/HealthHeroes/wiki/Risk-Analysis-Worksheet)
@@ -68,6 +93,26 @@ The Risk analysis that follows is based upon the analysis on the following page,
 ### Nominal Effort Calculation
 |**Screen/Report**|**Complexity**|**Obj Points**|**Notes**|
 | ------------- | ------------- |------------- | ------------- |
+|Game|Medium|2|Screen will be where the user plays the game|
+|Health Tracking|Medium|2|Screen will display several bits of data related to health|
+|**Subscreens**||||
+|View Points|Simple|1|Text displaying your total current points|
+|View Character|Simple|1|Displays your character that you are playing with|
+|View Character Modifications|Simple|1|Images displaying possible character modifications and how much it costs|
+|View Character Attributes|Simple|1|Text displaying all of the current attributes for your character|
+|View Tutorial|Simple|1|A simple video tutorial on how to play|
+|Level Character Up|Medium|2|Page where you can spend points to level up your character|
+|*||7|Object points for game screen|
+|Create Profile|Medium|2|Create a user profile|
+|Check Leaderboard|Simple|1|List of players ranked accordingly|
+|Track Workout Progress|Simple|1|Text displaying the progress of your workout|
+|_Screen Total_||15|Total object points for the screens|
+|**3GL Components**||||
+|Health App Integration|2@10|20|Support to connect app to several different health apps|
+|Game Components|2@10|20|Backend of the game and how everything works|
+|Server Components|2@10|20|Scripts for managing interaction with the app|
+|_3GL Total_||60|Total object points for the 3GL modules|
+|**Total Object Points**||75|Total object points for the project|
 
 ## Abuse Cases
 
