@@ -73,6 +73,6 @@ The Risk analysis that follows is based upon the analysis on the following page,
 
 |**Security Risk**|**How**|
 | ------------- | ------------- |
-|Insecure Design| We would likely have insecure design as we do not know what level of security design is required. As new programmers and product makers we do not have much experience in this field.|
-|Software and Data Integrity Failures| Our data integrity would likely not be high as our application deals directly with the health app provided by the phone.|
+|Send a Script via a Reflected Attack| An XXS Agent entices a user of the application to click a link on web page or in a phishing email, which contains a malicious script. The script is reflected off the web server and back to the HealthHeroes Application in an error message.|
+|Attack The Web Server| A Server Attacker exploits a vulnerability in the mobile platform and launches an attack on the HealthHeroes App’s web service.|
 
