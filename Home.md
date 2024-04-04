@@ -115,6 +115,8 @@ The Risk analysis that follows is based upon the analysis on the following page,
 |Server Components|2@10|20|Scripts for managing interaction with the app|
 |_3GL Total_||60|Total object points for the 3GL modules|
 |**Total Object Points**||75|Total object points for the project|
+### Effort Estimate
+
 
 ## Abuse Cases
 
