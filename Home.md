@@ -26,6 +26,7 @@ Welcome to the HealthHeroes wiki!
 | Read Interface | As a *Player* I want to be able to read the app interface so that I can properly use the features. |
 | Accurate GPS Position | As a *Player* I would like my position to be read by the app correctly within 0.1 miles so that I can track my distance traveled and be certain that the data is fairly accurate. |
 | View character attributes in detail | As a *Player* I want to be able to view my character attributes so that I know what I have changed about my character from the generic selection character. *Subcase of Check My Current Character* |
+| Encrypt Data Exchange | As a *Player* I would like the user data I enter to be encrypted when I level up/ interact with my character or track a workout so that I can be certain that the integrity of my user data is maintained. |
 
 
 
