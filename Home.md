@@ -115,8 +115,23 @@ The Risk analysis that follows is based upon the analysis on the following page,
 |Server Components|2@10|20|Scripts for managing interaction with the app|
 |_3GL Total_||60|Total object points for the 3GL modules|
 |**Total Object Points**||75|Total object points for the project|
-### Effort Estimate
 
+### Effort Estimate
+Assumptions
+-Productivity (PROD)
+ -PROD estimate is nominal (13)
+ -Justification: experience with some technologies in the technology plan
+-No code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 76 object points
+-Effort Estimate in person months (PM)
+ -Effort(PM) = 76/13 = 5.85 person months
+-Effort in Calendar Schedule
+ -Author @ 12 hours per week
+ -Assistant @ 18 hours per week
+ -120 hours (30x4) per month on the project
+ -6.83 months - (140 hours/person month x 5.85 person month)/ 120 hours/month
+
+### Initial Architecture
+!!!!put graph here!!!!!
 
 ## Abuse Cases
 
