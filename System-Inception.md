@@ -30,7 +30,8 @@
 
 ## Use Case Diagram
 The following diagram provides a graphical depiction of the HealthHeroes App requirement model. Functional requirements are represented using a blue background, non-functional requirements are represented using a purple background, and security requirements are represented using a golden background.
-![Use case diagram ](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/406aeb10-1730-4a43-b658-1ccf4dcd0a4f)
+![Use case diagram](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/d7421c38-f4e9-48cc-bbb7-79e6593e29e4)
+
 
 
 ## Technology Plan
