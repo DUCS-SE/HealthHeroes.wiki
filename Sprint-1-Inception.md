@@ -9,7 +9,13 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 ### Use Case Model
 MAKE USE CASE MODEL FOR ^^^
 
-## Abuse Cases
+### Actor Details
+
+| **User** | **Description** |
+| ------------- | ------------- |
+| Player  | A player is a person who uses the app to track their occasional workouts and gain points in game. |
+
+### Abuse Cases
 
 |**Security Risk**|**How**|
 | ------------- | ------------- |
