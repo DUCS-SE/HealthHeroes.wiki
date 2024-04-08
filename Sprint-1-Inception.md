@@ -1,6 +1,5 @@
 ## Requirements
 ## Abuse Cases
-## Abuse Cases
 
 |**Security Risk**|**How**|
 | ------------- | ------------- |
