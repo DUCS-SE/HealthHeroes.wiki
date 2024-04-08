@@ -14,9 +14,9 @@ The System Inception Model provides a high-level view of the HealthHeroes System
 | Random level up | As a *Player* I want to be able to randomly level up so that I can grow my character. |
 | Custom level up | As a *Player* I want to be able to level up in a way that is customizable so that I can grow my character in a way of my choice. |
 | Earn Points | As a *Player* I want to earn points so that I am able to use them on my character. These points can be earned through tracking multiple forms of exercising such as biking and running. |
-| Create Profile Page | As a *Player* I want to create a profile page including my username/ screen name, number id, and birthday so that friends can find me. |
+| Create Profile Page | As a *Player* I want to create a profile page including my username/ screen name, number id, and birthday so that friends can find me. I also want to be able to view my created character. |
 | Check Friends leaderboard | As a *Player* I want to check my Friends leaderboard so that I can compete with friends. |
-| Check My Current Character | As a *Player* I want to check my current character so I can see my progress. |
+| Check My Current Character | As a *Player* I want to check my current character from the profile page so I can see my progress. |
 | Interact Easily | As a *Player* I want to be able to interact easily so that I can focus on working out and not have to think about the app. |
 | Track My Run | As a *Player* I want to be able to see how far I have gone on a run so that I can see how much time I have worked out, the map of my run, and how many calories I have burnt. |
 | Track My Bike | As a *Player* I want to be able to see how far I have gone on a bike so that I can see how much time I have worked out, the map of my bike, and how many calories I have burnt. |
