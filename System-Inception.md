@@ -1,3 +1,4 @@
+The System Inception Model provides a high-level view of the HealthHeroes System. The model encompasses the initial requirements, risk analysis, technology plan, security assessment, and architecture for the system.
 # **Requirements Model**
 ## Product Users
 
