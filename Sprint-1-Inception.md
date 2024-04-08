@@ -22,7 +22,13 @@ MAKE USE CASE MODEL FOR ^^^
 |Send a Script via a Reflected Attack| As an _XXS Agent_ I would like to entice a Player to click a link on web page or in a phishing email, which contains a malicious script. The script is reflected off the web server and back to the HealthHeroes Application in an error message.|
 |Attack The Web Server| As a Server Attacker I want to exploit a vulnerability in the HealthHeroes mobile app and launch an attack on the HealthHeroes App’s web service.|
 
-## Estimate Effort
 ## Technology Plan
 ## Risk Analysis
+
+|**Risk**|**Mitigation**|
+| ------------- | ------------- |
+| Limited experience developing mobile apps. | Schedule for and work through online tutorials likely on YouTube. |
+| Time for the developer to work on the project is limited due to the demands of their class schedule. | Work on time management and make use of a planner to allocate time wisely to work on the project. |
+| Security Weakness causes system failure. | 1) Deploy Architectural Risk Analysis during each phase. 2) Develop a penetration testing plan. |
+
 ## Architecture for Sprint 1
