@@ -1,9 +1,4 @@
-# **Requirements Model**
-## Product Users
-
-| **User** | **Description** |
-| ------------- | ------------- |
-| Player  | A player is a person who uses the app to track their occasional workouts and gain points in game. |
+# **Requirements**
 
 ## Backlog
 
