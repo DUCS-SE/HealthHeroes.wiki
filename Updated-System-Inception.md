@@ -131,5 +131,5 @@ Assumptions
   * 7.96 months - (140 hours/person month x 6.82 person month)/ 120 hours/month
 
 ### Initial Architecture
-!!!!put graph here!!!!!
+![initial_architecture](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/639205db-1a95-4e34-ba39-2dd0375601a4)
 
