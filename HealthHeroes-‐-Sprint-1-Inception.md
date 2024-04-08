@@ -1,3 +1,4 @@
+Sprint 1 of the HealthHeroes project encompasses implementing the profile page. This page presents the Inception Model for the sprint.
 ## Requirements
 ## Abuse Cases
 
