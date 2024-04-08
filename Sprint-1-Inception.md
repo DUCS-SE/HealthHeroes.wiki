@@ -1,5 +1,11 @@
 Sprint 1 of the HealthHeroes project encompasses implementing the profile page. This page presents the Inception Model for the sprint.
 ## Requirements
+### Backlog
+|**Label**|**User Story**|
+| ------------- | ------------- |
+| Create Profile Page | As a _Player_ I want to create a profile page including my username/ screen name, number id, and birthday so that friends can find me. |
+| Check My Current Character | As a _Player_ I want to check my current character from the profile page so I can see my progress. |
+
 ## Abuse Cases
 
 |**Security Risk**|**How**|
