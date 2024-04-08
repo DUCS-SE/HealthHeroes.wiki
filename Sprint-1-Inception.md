@@ -19,8 +19,8 @@ MAKE USE CASE MODEL FOR ^^^
 
 |**Security Risk**|**How**|
 | ------------- | ------------- |
-|Send a Script via a Reflected Attack| An XXS Agent entices a user of the application to click a link on web page or in a phishing email, which contains a malicious script. The script is reflected off the web server and back to the HealthHeroes Application in an error message.|
-|Attack The Web Server| A Server Attacker exploits a vulnerability in the mobile platform and launches an attack on the HealthHeroes App’s web service.|
+|Send a Script via a Reflected Attack| As an _XXS Agent_ I would like to entice a Player to click a link on web page or in a phishing email, which contains a malicious script. The script is reflected off the web server and back to the HealthHeroes Application in an error message.|
+|Attack The Web Server| As a Server Attacker I want to exploit a vulnerability in the HealthHeroes mobile app and launch an attack on the HealthHeroes App’s web service.|
 
 ## Estimate Effort
 ## Technology Plan
