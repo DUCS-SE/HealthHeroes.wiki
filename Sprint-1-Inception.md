@@ -7,7 +7,7 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 | Check My Current Character | As a _Player_ I want to check my current character from the profile page so I can see my progress. |
 
 ### Use Case Model
-![use_case_sprint_1 (1)](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/d822ee7d-d3b2-40df-afcf-6e6bca07e39f)
+![use_case_sprint_1 (2)](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/1ae8cc6a-5df2-4e86-9c3c-a93397059d06)
 
 ### Actor Details
 
