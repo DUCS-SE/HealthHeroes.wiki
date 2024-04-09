@@ -26,8 +26,8 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 ### Story point effort estimate
 |**Story points/Subscreens**|**Complexity**|**Obj Points**|**Notes/Justification**|
 | ------------- | ------------- | ------------- | ------------- |
-| Create Profile | Medium | 2 | Create a user profile and manage character// fairly simple, but multiple elements to implement |
-| View Character | Simple | 1 | Displays your character that you are playing with// easy because it is simple and we would just have to portray one element |
+| Create Profile | Medium | 2 | Create a user profile and manage character/Fairly simple, but multiple elements to implement |
+| View Character | Simple | 1 | Displays your character that you are playing with//It is simple because we would just have to portray one element |
 | Screen Total | | 3 | Total object points for the screens |
 
 ## Technology Plan
