@@ -23,7 +23,19 @@ MAKE USE CASE MODEL FOR ^^^
 |Attack The Web Server| As a Server Attacker I want to exploit a vulnerability in the HealthHeroes mobile app and launch an attack on the HealthHeroes App’s web service.|
 
 ## Technology Plan
-DO THIS PLEASE!!!
+|**Technology**|**Experience Rating**|
+| ------------- | ------------- |
+|**Phone App Technologies**||
+|iOS|Tutorial|
+|**Health App Integration**||
+|Samsung Privileged Health|None|
+|HealthKit(Apple)|None|
+|**Application & Web Development**||
+|Javascript|Moderate|
+|Typescript|Small Scale|
+|Java|None|
+|JQuery Mobile|None|
+|Bootstrap Framework|None|
 
 ## Risk Analysis
 
