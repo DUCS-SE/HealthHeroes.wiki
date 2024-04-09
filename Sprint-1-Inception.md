@@ -34,4 +34,4 @@ DO THIS PLEASE!!!
 | Security Weakness causes system failure. | 1) Deploy Architectural Risk Analysis during each phase. 2) Develop a penetration testing plan. |
 
 ## Architecture for Sprint 1
-![Architecture for Sprint 1](https://go.gliffy.com/go/html5/13824287)
+![architecture_for_sprint_1](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/427f7b99-dd51-4358-826f-804c3ad3cdf8)
