@@ -9,3 +9,4 @@ The Health Heroes application is a mobile app that gamifies users' workouts to m
 * [Updated System Inception](https://github.com/DUCS-SE/HealthHeroes/wiki/Updated-System-Inception)
 * Sprint 1
   * [Sprint 1 Inception](https://github.com/DUCS-SE/HealthHeroes/wiki/Sprint-1-Inception)
+  * [Sprint 1 Elaboration](https://github.com/DUCS-SE/HealthHeroes/wiki/Sprint-1-Elaboration)
