@@ -1,1 +1,46 @@
-hhh
+Sprint 1 of the HealthHeroes project encompasses implementing the profile page. This page presents the Elaboration Model for the sprint.
+## Requirements
+!!!disclaimer might have to make a trello board for requirements
+### Sprint Backlog
+|**Label**|**User Story**|
+| ------------- | ------------- |
+| Create Profile Page | As a _Player_ I want to create a profile page including my username/ screen name, number id, and birthday so that friends can find me. |
+| Check My Current Character | As a _Player_ I want to check my current character from the profile page so I can see my progress. |
+
+### Use Case Model
+![use_case_sprint_1 (2)](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/1ae8cc6a-5df2-4e86-9c3c-a93397059d06)
+
+### Actor Details
+
+| **User** | **Description** |
+| ------------- | ------------- |
+| Player  | A player is a person who uses the app to track their occasional workouts and gain points in game. |
+
+## Requirements Analysis
+### Create Profile Page Story
+For Sprint 1, we will deal with a single simple profile. The functionality to cover more complex profile option may be implemented in later sprints.
+### Object Analysis (Create Profile Page)
+!!!make graph
+
+### Check My Current Character Story
+!!might write something here
+### Object Analysis (Check My Current Character)
+!!!make graph
+
+## Design
+### Elaboration Class Diagram
+!!!make graph
+
+### Elaboration Architecture
+!!!make graph
+
+## Sprint 1 Acceptance Plan
+### Functionality Tested
+_Create Profile Page Use Case_
+After the completion of Sprint 1 the following functionality of the Create Profile Page Use Case will be implemented:
+* The player will make a unique username, screen name, and birthday.
+* The player will be able to be identified by username.
+* In a later sprint, friends will be implemented: players can find their friends with unique usernames.
+
+### Testing Methodology
+An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. For purposes of the test username: "aaa", screen name "hero", and birthday "01/01/1999" will be used. Most of the functionalities can be verified by visual inspection. Each element should be displayed with the appropriate title.
