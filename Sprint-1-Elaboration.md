@@ -31,7 +31,7 @@ _Precondition:_ The user interface for viewing the character has been created in
 !!!make graph
 
 ### Elaboration Architecture
-!!!make graph
+![elaboration_architecture](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/d5ee0220-79d6-496c-b400-dd70814aefc2)
 
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
