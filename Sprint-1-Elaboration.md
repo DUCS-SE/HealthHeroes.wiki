@@ -1,6 +1,5 @@
 Sprint 1 of the HealthHeroes project encompasses implementing the profile page. This page presents the Elaboration Model for the sprint.
 ## Requirements
-!!!disclaimer might have to make a trello board for requirements
 ### Sprint Backlog
 |**Label**|**User Story**|
 | ------------- | ------------- |
