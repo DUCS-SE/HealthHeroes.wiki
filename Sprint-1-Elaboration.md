@@ -28,7 +28,9 @@ _Precondition:_ The user interface for viewing the character has been created in
 
 ## Design
 ### Elaboration Class Diagram
-!!!make graph
+![elaboration_class_diagram](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/f557da84-0d00-4bbf-a42f-935e86acc5db)
+
+
 
 ### Elaboration Architecture
 ![elaboration_architecture](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/d5ee0220-79d6-496c-b400-dd70814aefc2)
