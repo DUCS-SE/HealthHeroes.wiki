@@ -22,7 +22,7 @@ For Sprint 1, we will deal with a single simple profile. The functionality to co
 !!!make graph
 
 ### Check My Current Character Story
-!!might write something here
+_Precondition:_ The user interface for viewing the character has been created in the Create Profile Page use case.
 ### Object Analysis (Check My Current Character)
 !!!make graph
 
