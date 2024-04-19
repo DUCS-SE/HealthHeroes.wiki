@@ -19,7 +19,7 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 ### Create Profile Page Story
 For Sprint 1, we will deal with a single simple profile. The functionality to cover more complex profile option may be implemented in later sprints.
 ### Object Analysis (Create Profile Page)
-!!!make graph
+![objectanalysisse](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/5218455f-d440-4c46-9eeb-ed992ad29d60)
 
 ### Check My Current Character Story
 _Precondition:_ The user interface for viewing the character has been created in the Create Profile Page use case.
