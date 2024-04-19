@@ -24,7 +24,7 @@ For Sprint 1, we will deal with a single simple profile. The functionality to co
 ### Check My Current Character Story
 _Precondition:_ The user interface for viewing the character has been created in the Create Profile Page use case.
 ### Object Analysis (Check My Current Character)
-![objectanalysisse2](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/4a7bc95e-e296-4969-937f-b90425e2746f)
+![objectanalysisse2 (1)](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/3cfadf6c-0a2d-4214-9824-5316ba028f97)
 
 ## Design
 ### Elaboration Class Diagram
