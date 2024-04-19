@@ -17,7 +17,7 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 
 ## Requirements Analysis
 ### Create Profile Page Story
-For Sprint 1, we will deal with a single simple profile. The functionality to cover more complex profile option may be implemented in later sprints.
+_For Sprint 1, we will deal with a single simple profile. The functionality to cover more complex profile option may be implemented in later sprints._
 ### Object Analysis (Create Profile Page)
 ![objectanalysisse](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/5218455f-d440-4c46-9eeb-ed992ad29d60)
 
@@ -38,6 +38,7 @@ _Precondition:_ The user interface for viewing the character has been created in
 ## Sprint 1 Acceptance Plan
 ### Functionality Tested
 _Create Profile Page Use Case_
+
 After the completion of Sprint 1 the following functionality of the Create Profile Page Use Case will be implemented:
 * The player will make a unique username, screen name, and birthday.
 * The player will be able to be identified by username.
