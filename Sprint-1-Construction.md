@@ -6,6 +6,7 @@
 | Check My Current Character | As a _Player_ I want to check my current character from the profile page so I can see my progress. |
 
 ### Use Case Model
+make graph
 
 ### Actor Details
 
