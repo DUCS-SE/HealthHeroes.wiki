@@ -6,7 +6,8 @@
 | Check My Current Character | As a _Player_ I want to check my current character from the profile page so I can see my progress. |
 
 ### Use Case Model
-make graph
+![use_case_model_sprint_1_construction](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/4c49cebe-74de-4874-a160-29aa6b0dc501)
+
 
 ### Actor Details
 
