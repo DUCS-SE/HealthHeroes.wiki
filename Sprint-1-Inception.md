@@ -24,6 +24,7 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 
 ## Effort Estimate
 ### Story point effort estimate
+We used planning poker in class and in team meetings to decide/ come to an agreement on how we wanted to implement the user stories. This was our scale: big number cards mean that you are overwhelmed, little numbers mean that you agree/understand.
 |**Story points/Subscreens**|**Complexity**|**Obj Points**|**Notes/Justification**|
 | ------------- | ------------- | ------------- | ------------- |
 | Create Profile | Medium | 2 | Create a user profile and manage character/Fairly simple, but multiple elements to implement |
