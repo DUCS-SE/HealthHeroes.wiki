@@ -1,3 +1,4 @@
+Sprint 1 of the ODHkr project encompasses implementing the viewing of a hike. The functionality chosen will, while providing a functional system, allow us to explore application development using Cordova, to explore using Google Maps, and to learn the various development tools such as Git, Visual Paradigm, and version control using Bitbucket. This page presents the Construction Model for the sprint.
 ## Requirements
 ### Sprint Backlog
 |**Label**|**User Story**|
