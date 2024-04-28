@@ -29,12 +29,11 @@
 
 
 ## Revised Use Case Diagram
-GOTTA FIX THIS ACCORDING TO ODHKR EXAMPLE
 ![Use case diagram](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/e45e4689-5cae-4bc4-8ce1-9ea1782fc2c1)
 
 
 
-
+# Analysis
 ## Technology Plan
 |**Technology**|**Experience Rating**|
 | ------------- | ------------- |
