@@ -1,5 +1,5 @@
-Sprint 1 of the ODHkr project encompasses implementing the viewing of a hike. The functionality chosen will, while providing a functional system, allow us to explore application development using Cordova, to explore using Google Maps, and to learn the various development tools such as Git, Visual Paradigm, and version control using Bitbucket. This page presents the Construction Model for the sprint.
-## Requirements
+Sprint 1 of the HealthHeroes project encompasses implementing the profile page. This page presents the Construction Model for the sprint.
+# Requirements
 ### Sprint Backlog
 |**Label**|**User Story**|
 | ------------- | ------------- |
@@ -16,4 +16,51 @@ Sprint 1 of the ODHkr project encompasses implementing the viewing of a hike. Th
 | ------------- | ------------- |
 | Player  | A player is a person who uses the app to track their occasional workouts and gain points in game. |
 
-## Analysis
+# Analysis
+## Sequence Diagram for Create Profile Page:
+!!!!!!
+## Action Diagram for Create Profile Page:
+!!!!!!
+
+## Sequence Diagram for Check My Current Character:
+!!!!!!
+## Action Diagram for Check My Current Character:
+!!!!!!
+
+# Design
+## Class Diagram
+do this!!!!!
+## Development Model
+do this!!!!!
+## UI 
+do this!!!!!
+## Database Model
+do this!!!!!
+## Sprint 1 Architecture
+do this!!!!!
+
+
+# Implementation
+do this!!!!!
+
+# Testing
+## Sprint 1 Acceptance Plan
+### Functionality Tested
+_Create Profile Page Use Case_
+
+After the completion of Sprint 1 the following functionality of the Create Profile Page Use Case will be implemented:
+* The player will make a unique username, screen name, and birthday.
+* The player will be able to be identified by username.
+* In a later sprint, friends will be implemented: players can find their friends with unique usernames.
+
+### Testing Methodology
+An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. For purposes of the test username: "aaa", screen name "hero", and birthday "01/01/1999" will be used. Most of the functionalities can be verified by visual inspection. Each element should be displayed with the appropriate title.
+
+## Sprint 1 Unit Testing Guidelines
+do this!!!!!
+
+## Sprint 1 Integration Plan
+do this!!!!!
+
+## Sprint 1 Security Test Plan
+do this!!!!!
