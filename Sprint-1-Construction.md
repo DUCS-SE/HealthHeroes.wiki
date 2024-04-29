@@ -34,7 +34,11 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 ## Development Model
 do this!!!!!
 ## UI 
-do this!!!!!
+![CreateAccountWithText](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/3fe34a8e-ed0e-49f7-baf8-e23cc091a119)
+**Note:** Create Account is the startup page for Spring 1. The text input and the submit button will be active.
+![CharacterWithText](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/43af9f72-9ca3-4314-b703-5b3bd2bffa2f)
+**Note:** The stats are placeholders and the bottom tabs do not navigate.
+
 ## Database Model
 The data for a profile, character, and the points of interest along the profile will be stored locally on the mobile device in an MySQL database. In later sprints, they will be loaded from a server.
 ![data design sprint 1 construct](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/f12ccc3f-2799-44e0-858c-15c5cf77bf46)
