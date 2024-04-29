@@ -39,7 +39,7 @@ do this!!!!!
 ![data design sprint 1 construct](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/f12ccc3f-2799-44e0-858c-15c5cf77bf46)
 
 ## Sprint 1 Architecture
-do this!!!!!
+![sprint_1_const_arch (1)](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/023dde96-4829-418e-bf2f-409bdec2e1d0)
 
 
 # Implementation
