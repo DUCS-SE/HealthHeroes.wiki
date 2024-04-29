@@ -15,6 +15,13 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 | ------------- | ------------- |
 | Player  | A player is a person who uses the app to track their occasional workouts and gain points in game. |
 
+### Abuse Cases
+
+|**Security Risk**|**How**|
+| ------------- | ------------- |
+|Send a Script via a Reflected Attack| As an _XXS Agent_ I would like to entice a Player to click a link on web page or in a phishing email, which contains a malicious script. The script is reflected off the web server and back to the HealthHeroes Application in an error message.|
+|Attack The Web Server| As a Server Attacker I want to exploit a vulnerability in the HealthHeroes mobile app and launch an attack on the HealthHeroes App’s web service.|
+
 ## Requirements Analysis
 ### Create Profile Page Story
 _For Sprint 1, we will deal with a single simple profile. The functionality to cover more complex profile option may be implemented in later sprints._
