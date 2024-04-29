@@ -29,7 +29,8 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 
 # Design
 ## Class Diagram
-do this!!!!!
+![sprint_1_construction_class_design](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/83f8fe33-9f40-43f9-8ba5-abbf478a0dd4)
+
 ## Development Model
 do this!!!!!
 ## UI 
