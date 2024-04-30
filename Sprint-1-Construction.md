@@ -24,11 +24,8 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 |Attack The Web Server| As a Server Attacker I want to exploit a vulnerability in the HealthHeroes mobile app and launch an attack on the HealthHeroes App’s web service.|
 
 # Analysis
-## Sequence Diagram for Create Profile Page:
-!!!!!!
-
-## Sequence Diagram for Check My Current Character:
-!!!!!!
+## Sequence Diagram for Use Cases:
+![sprint_1_const_sequence_diagram](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/4b6b6246-7c5c-46f4-b330-142a774db86f)
 
 ## Action Diagram for Send a Script via a Reflected Attack:
 !!!!!!
@@ -37,7 +34,7 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 
 # Design
 ## Class Diagram
-![sprint_1_construction_class_design](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/83f8fe33-9f40-43f9-8ba5-abbf478a0dd4)
+![sprint_1_construction_class_design](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/99b4a701-e946-44db-a7e9-81387881fec7)
 
 ## Development Model
 do this!!!!!
