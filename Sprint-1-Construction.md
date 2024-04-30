@@ -59,7 +59,56 @@ The data for a profile, character, and the points of interest along the profile 
 
 
 # Implementation
-do this!!!!!
+* Documentation:
+  * Code Comments:
+    * Write comments explaining complex logic, functions, and classes.
+    * Place comments above code blocks, not within.
+  * Function Documentation:
+    * Include a comment block for each function that describes what it does, input parameters, return values, and exceptions.
+  * Class Documentation:
+    * Have a brief description of each class along with its roles and methods.
+* Code Format\
+  Consistent code formatting helps with readability and can decrease the amount of merge conflicts. Use these standards:
+  * Indentation:
+    * Use 4 spaces for indentation
+    * Maintain consistent indentation
+  * Line Length:
+    * Keep lines at a max of 80 characters if possible
+    * Break long lines where it makes sense, using appropriate indentation
+  * Braces/Brackets:
+    * Place opening and closing braces on their own line
+  * Spaces:
+    * Insert a space after commas, around operators, and between keywords and parentheses
+  * Consistent Structure:
+    * Organize code into logical sections: imports, constants, class definitions, etc
+    * Group related properties/methods together
+* Naming Conventions
+  * Variables and Methods:
+    * Use camelCase for variable and method names
+    * Start method names with verbs to indicate their action like ‘getCharacterInfo’
+  * Classes:
+    * Use PascalCase for class names
+    * Avoid abbreviations and use full words where possible
+  * Constants:
+    * Use UPPER_CASE_WITH_UNDERSCORES for constants
+* Secure Coding Principles:
+  * Input Validation:
+    * Validate all user input to prevent injection attacks
+    * Use regular expression or built-in validation to sanitize inputs
+  * Parameterization:
+    * Use parameterized queries to prevent SQL injection
+    * Avoid adding strings together to make queries
+  * Authentication and Authorization:
+    * Store passwords securely (hashing and salting)
+    * Implement role-based access control
+  * Session Management:
+    * Implement secure session handling
+    * Ensure sessions are invalidated after logging out or timing out
+  * Error Handling and Logging
+    * Make sure that error logs do not leak sensitive information
+  * Secure Data Handling:
+    * Use encryption for storage and transmission of data
+    * Employ secure protocols like HTTPS to communicate between the client and the server
 
 # Testing
 ## Sprint 1 Acceptance Plan
