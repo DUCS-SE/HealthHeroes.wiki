@@ -70,7 +70,7 @@ An alpha test will be conducted by the developers to verify that each of the fun
 The tests should be organized logically by their feature or functionality. The names of the tests should be clear and consistent. The majority of the code should be covered, especially the critical paths. They should test both common and edge cases. Use asserts to catch any unexpected outputs. The tests should be isolated from other dependencies like a database or API. The execution time of the tests should be consistent and fast, and each one should be documented with a description of the purpose.
 
 ## Sprint 1 Integration Plan
-do this!!!!!
+The first thing to be integrated will be the backend and database. The logic in the backend should properly interact with the MySQL database. To test this, we will write code to create a profile in the backend to see if the data is stored correctly in the database. Then, we will attempt to retrieve data from the database to confirm accuracy. Next to be integrated would be the UI. The Create Account page will be implemented with the backend to ensure the user can create a profile. To test this, we will create a profile using the UI and check that everything went as expected. Then, the character page will be implemented to allow the new user to view their character on their profile. This will be tested by going to the character page and seeing if the correct information is shown. Then, all the components will be integrated together to complete the workflow. This is when we'd test the entire workflow by creating an account, and then viewing the character on that account to ensure everything is working properly.
 
 ## Sprint 1 Security Test Plan
 do this!!!!!
