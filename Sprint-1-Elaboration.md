@@ -33,6 +33,11 @@ _Precondition:_ The user interface for viewing the character has been created in
 ### Object Analysis (Check My Current Character)
 ![objectanalysisse2 (1)](https://github.com/DUCS-SE/HealthHeroes/assets/64157586/3cfadf6c-0a2d-4214-9824-5316ba028f97)
 
+### Action Diagram(Send a Script via a Reflected Attack)
+![action_diagrams](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/01010b36-87e9-45dd-a38f-bc1ed385a3a6)
+
+### Action Diagram(Attack The Web Server)
+
 ## Design
 ### Elaboration Class Diagram
 ![elaboration_class_diagram](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/f557da84-0d00-4bbf-a42f-935e86acc5db)
