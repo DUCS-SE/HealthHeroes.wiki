@@ -37,6 +37,7 @@ _Precondition:_ The user interface for viewing the character has been created in
 ![action_diagrams](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/01010b36-87e9-45dd-a38f-bc1ed385a3a6)
 
 ### Action Diagram(Attack The Web Server)
+![action_diagram_attack_the_web_server_](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/e6da9151-c5bf-4c5d-8141-f92e435aa38d)
 
 ## Design
 ### Elaboration Class Diagram
