@@ -26,12 +26,13 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 # Analysis
 ## Sequence Diagram for Create Profile Page:
 !!!!!!
-## Action Diagram for Create Profile Page:
-!!!!!!
 
 ## Sequence Diagram for Check My Current Character:
 !!!!!!
-## Action Diagram for Check My Current Character:
+
+## Action Diagram for Send a Script via a Reflected Attack:
+!!!!!!
+## Action Diagram for Attack The Web Server:
 !!!!!!
 
 # Design
