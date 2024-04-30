@@ -67,7 +67,7 @@ After the completion of Sprint 1 the following functionality of the Create Profi
 An alpha test will be conducted by the developers to verify that each of the functionalities listed are implemented. For purposes of the test username: "aaa", screen name "hero", and birthday "01/01/1999" will be used. Most of the functionalities can be verified by visual inspection. Each element should be displayed with the appropriate title.
 
 ## Sprint 1 Unit Testing Guidelines
-do this!!!!!
+The tests should be organized logically by their feature or functionality. The names of the tests should be clear and consistent. The majority of the code should be covered, especially the critical paths. They should test both common and edge cases. Use asserts to catch any unexpected outputs. The tests should be isolated from other dependencies like a database or API. The execution time of the tests should be consistent and fast, and each one should be documented with a description of the purpose.
 
 ## Sprint 1 Integration Plan
 do this!!!!!
