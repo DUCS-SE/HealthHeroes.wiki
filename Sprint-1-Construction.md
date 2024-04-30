@@ -28,9 +28,11 @@ Sprint 1 of the HealthHeroes project encompasses implementing the profile page. 
 ![sprint_1_const_sequence_diagram](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/4b6b6246-7c5c-46f4-b330-142a774db86f)
 
 ## Action Diagram for Send a Script via a Reflected Attack:
-!!!!!!
+![action_diagrams](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/a5115afd-d02b-4e29-9c7c-cb16846c1020)
+
 ## Action Diagram for Attack The Web Server:
-!!!!!!
+![action_diagram_attack_the_web_server_](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/5b01bcb4-e4cf-471e-a24b-c88d789f8f4d)
+
 
 # Design
 ## Class Diagram
