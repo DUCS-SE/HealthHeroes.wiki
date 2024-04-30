@@ -52,10 +52,11 @@ do this!!!!!
 
 ## Database Model
 The data for a profile, character, and the points of interest along the profile will be stored locally on the mobile device in an MySQL database. In later sprints, they will be loaded from a server.
+
 ![data design sprint 1 construct](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/f12ccc3f-2799-44e0-858c-15c5cf77bf46)
 
 ## Sprint 1 Architecture
-![sprint_1_const_arch (1)](https://github.com/DUCS-SE/HealthHeroes/assets/122952241/023dde96-4829-418e-bf2f-409bdec2e1d0)
+![sprint_1_const_arch](https://github.com/DUCS-SE/HealthHeroes/assets/123134820/7039a651-9320-4f9a-9b45-0a8f64fc48b5)
 
 
 # Implementation
